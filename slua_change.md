@@ -1,4 +1,5 @@
 遵循以下步骤可以重做对slua的所有改动
+> 用于调整slua版本、lua版本等，UVue release已经完成下面的操作
 
 1. 下载slua v1.1.1压缩包并全部解压入工程
 - 删除所根目录下 `build/`,`standalone`,`tools`,`.tarvis.yml`,`readme.md`,`appveyor.yml`,`benchmark.png`
